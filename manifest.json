@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Lưu video Facebook và Messenger",
+  "version": "1.1.3",
+  "description": "Lưu video từ trình phát Facebook và Messenger vào thư mục Downloads.",
+  "permissions": ["downloads", "storage", "webRequest", "webNavigation"],
+  "host_permissions": [
+    "https://*.facebook.com/*",
+    "https://*.messenger.com/*",
+    "https://*.fbcdn.net/*",
+    "https://*.fbsbx.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.facebook.com/*", "https://*.messenger.com/*"],
+      "js": ["background-shared.js", "reel.js", "player.js"]
+    }
+  ]
+}
