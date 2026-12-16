@@ -1,0 +1,459 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tram Bach Khoa//Lich cua toi//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lịch học 20261
+BEGIN:VEVENT
+UID:tbk-20261-768157-20261214-555@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261214T021500Z
+DTEND:20261214T044500Z
+SUMMARY:Cơ sở dữ liệu
+LOCATION:B1-208
+DESCRIPTION:Mã lớp 768157 · IT3090-(KHMT+KTMT) K69-N02\nTheo TKB học 
+ kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đ
+ ổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-174345-20261215-505@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261215T012500Z
+DTEND:20261215T030500Z
+SUMMARY:Vật lý đại cương II
+LOCATION:D9-301
+DESCRIPTION:Mã lớp 174345 · Toán-tin\, HT thông tin-K70S\nTheo TKB h
+ ọc kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã tha
+ y đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-173539-20261215-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261215T053000Z
+DTEND:20261215T075500Z
+SUMMARY:Xác suất thống kê
+LOCATION:D6-107
+DESCRIPTION:Mã lớp 173539 · (Blend)-ĐK & TĐH-K70C\nTheo TKB học k
+ ỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đ
+ ổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-174347-20261216-405@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261215T234500Z
+DTEND:20261216T011500Z
+SUMMARY:Vật lý đại cương II
+LOCATION:D3-504
+DESCRIPTION:Mã lớp 174347 · Toán-tin\, HT thông tin-K70S\nTheo TKB h
+ ọc kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã tha
+ y đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-175325-20261216-560@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261216T022000Z
+DTEND:20261216T044500Z
+SUMMARY:Kinh tế chính trị Mác - Lênin
+LOCATION:TC-501
+DESCRIPTION:Mã lớp 175325 · Toàn trường-K69S\nTheo TKB học kỳ 2
+ 0261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, 
+ xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172890-20261216-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261216T053000Z
+DTEND:20261216T075500Z
+SUMMARY:Cơ sở dữ liệu
+LOCATION:D9-101
+DESCRIPTION:Mã lớp 172890 · KT máy tính-K69C\nTheo TKB học kỳ 202
+ 61 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xe
+ m lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-767679-20261216-930@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261216T083000Z
+DTEND:20261216T093000Z
+SUMMARY:Chạy
+LOCATION:SVĐ 1
+DESCRIPTION:Mã lớp 767679 · Lớp 21-Chạy -C\nTheo TKB học kỳ 202
+ 61 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xe
+ m lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172897-20261217-405@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261216T234500Z
+DTEND:20261217T030500Z
+SUMMARY:Technical Writing and Presentation
+LOCATION:D4-305
+DESCRIPTION:Mã lớp 172897 · KH máy tính - KT máy tính-K69S\nTheo TK
+ B học kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã 
+ thay đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172861-20261217-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261217T053000Z
+DTEND:20261217T085000Z
+SUMMARY:Kiến trúc máy tính
+LOCATION:D9-105
+DESCRIPTION:Mã lớp 172861 · KH máy tính - KT máy tính-K70C\nTheo TK
+ B học kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã 
+ thay đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-769581-20261218-430@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261218T001000Z
+DTEND:20261218T021500Z
+SUMMARY:Vật lý đại cương II
+LOCATION:D3-506
+DESCRIPTION:Mã lớp 769581 · 115-Thời gian bắt đầu TN từ ngày 
+ 9/11/2026\nTheo TKB học kỳ 20261 (bản 11/09/2026)\, Trạm Bách Kho
+ a. Có thể đã thay đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172854-20261218-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261218T053000Z
+DTEND:20261218T075500Z
+SUMMARY:Nhập môn các phương pháp tối ưu
+LOCATION:D9-304
+DESCRIPTION:Mã lớp 172854 · KH máy tính -K70C\nTheo TKB học kỳ 20
+ 261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, x
+ em lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-174345-20261222-505@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261222T012500Z
+DTEND:20261222T030500Z
+SUMMARY:Vật lý đại cương II
+LOCATION:D9-301
+DESCRIPTION:Mã lớp 174345 · Toán-tin\, HT thông tin-K70S\nTheo TKB h
+ ọc kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã tha
+ y đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-173539-20261222-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261222T053000Z
+DTEND:20261222T075500Z
+SUMMARY:Xác suất thống kê
+LOCATION:D6-107
+DESCRIPTION:Mã lớp 173539 · (Blend)-ĐK & TĐH-K70C\nTheo TKB học k
+ ỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đ
+ ổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-175013-20261223-405@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261222T234500Z
+DTEND:20261223T021000Z
+SUMMARY:Văn hóa kinh doanh và tinh thần khởi nghiệp
+LOCATION:D6-407
+DESCRIPTION:Mã lớp 175013 · (Blend)-Bổ trợ-K69S\nTheo TKB học k
+ ỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đ
+ ổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-175323-20261223-560@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261223T022000Z
+DTEND:20261223T044500Z
+SUMMARY:Kinh tế chính trị Mác - Lênin
+LOCATION:TC-501
+DESCRIPTION:Mã lớp 175323 · Toàn trường-K69S\nTheo TKB học kỳ 2
+ 0261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, 
+ xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172890-20261223-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261223T053000Z
+DTEND:20261223T075500Z
+SUMMARY:Cơ sở dữ liệu
+LOCATION:D9-101
+DESCRIPTION:Mã lớp 172890 · KT máy tính-K69C\nTheo TKB học kỳ 202
+ 61 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xe
+ m lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-767679-20261223-930@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261223T083000Z
+DTEND:20261223T093000Z
+SUMMARY:Chạy
+LOCATION:SVĐ 1
+DESCRIPTION:Mã lớp 767679 · Lớp 21-Chạy -C\nTheo TKB học kỳ 202
+ 61 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xe
+ m lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172897-20261224-405@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261223T234500Z
+DTEND:20261224T030500Z
+SUMMARY:Technical Writing and Presentation
+LOCATION:D4-305
+DESCRIPTION:Mã lớp 172897 · KH máy tính - KT máy tính-K69S\nTheo TK
+ B học kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã 
+ thay đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172861-20261224-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261224T053000Z
+DTEND:20261224T085000Z
+SUMMARY:Kiến trúc máy tính
+LOCATION:D9-105
+DESCRIPTION:Mã lớp 172861 · KH máy tính - KT máy tính-K70C\nTheo TK
+ B học kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã 
+ thay đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172854-20261225-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261225T053000Z
+DTEND:20261225T075500Z
+SUMMARY:Nhập môn các phương pháp tối ưu
+LOCATION:D9-304
+DESCRIPTION:Mã lớp 172854 · KH máy tính -K70C\nTheo TKB học kỳ 20
+ 261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, x
+ em lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-174345-20261229-505@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261229T012500Z
+DTEND:20261229T030500Z
+SUMMARY:Vật lý đại cương II
+LOCATION:D9-301
+DESCRIPTION:Mã lớp 174345 · Toán-tin\, HT thông tin-K70S\nTheo TKB h
+ ọc kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã tha
+ y đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-173539-20261229-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261229T053000Z
+DTEND:20261229T075500Z
+SUMMARY:Xác suất thống kê
+LOCATION:D6-107
+DESCRIPTION:Mã lớp 173539 · (Blend)-ĐK & TĐH-K70C\nTheo TKB học k
+ ỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đ
+ ổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-174347-20261230-405@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261229T234500Z
+DTEND:20261230T011500Z
+SUMMARY:Vật lý đại cương II
+LOCATION:D3-504
+DESCRIPTION:Mã lớp 174347 · Toán-tin\, HT thông tin-K70S\nTheo TKB h
+ ọc kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã tha
+ y đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-175325-20261230-560@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261230T022000Z
+DTEND:20261230T044500Z
+SUMMARY:Kinh tế chính trị Mác - Lênin
+LOCATION:TC-501
+DESCRIPTION:Mã lớp 175325 · Toàn trường-K69S\nTheo TKB học kỳ 2
+ 0261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, 
+ xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172890-20261230-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261230T053000Z
+DTEND:20261230T075500Z
+SUMMARY:Cơ sở dữ liệu
+LOCATION:D9-101
+DESCRIPTION:Mã lớp 172890 · KT máy tính-K69C\nTheo TKB học kỳ 202
+ 61 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xe
+ m lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-767679-20261230-930@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261230T083000Z
+DTEND:20261230T093000Z
+SUMMARY:Chạy
+LOCATION:SVĐ 1
+DESCRIPTION:Mã lớp 767679 · Lớp 21-Chạy -C\nTheo TKB học kỳ 202
+ 61 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xe
+ m lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172897-20261231-405@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261230T234500Z
+DTEND:20261231T030500Z
+SUMMARY:Technical Writing and Presentation
+LOCATION:D4-305
+DESCRIPTION:Mã lớp 172897 · KH máy tính - KT máy tính-K69S\nTheo TK
+ B học kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã 
+ thay đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172861-20261231-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20261231T053000Z
+DTEND:20261231T085000Z
+SUMMARY:Kiến trúc máy tính
+LOCATION:D9-105
+DESCRIPTION:Mã lớp 172861 · KH máy tính - KT máy tính-K70C\nTheo TK
+ B học kỳ 20261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã 
+ thay đổi\, xem lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172854-20270101-750@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270101T053000Z
+DTEND:20270101T075500Z
+SUMMARY:Nhập môn các phương pháp tối ưu
+LOCATION:D9-304
+DESCRIPTION:Mã lớp 172854 · KH máy tính -K70C\nTheo TKB học kỳ 20
+ 261 (bản 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, x
+ em lại thông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-174347-20270107-570-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270107T023000Z
+DTEND:20270107T050000Z
+SUMMARY:Thi: Vật lý đại cương II (Nhóm 1)
+LOCATION:D5-503
+DESCRIPTION:Mã lớp 174347 · Toán-tin\, HT thông tin-K70S · Kíp 2 ·
+  giờ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/0
+ 9/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại thông
+  báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-174347-20270107-570-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270107T023000Z
+DTEND:20270107T050000Z
+SUMMARY:Thi: Vật lý đại cương II (Nhóm 2)
+LOCATION:D6-208
+DESCRIPTION:Mã lớp 174347 · Toán-tin\, HT thông tin-K70S · Kíp 2 ·
+  giờ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/0
+ 9/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại thông
+  báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-173539-20270109-420-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270109T000000Z
+DTEND:20270109T023000Z
+SUMMARY:Thi: Xác suất thống kê (Nhóm 2)
+LOCATION:D9-302
+DESCRIPTION:Mã lớp 173539 · (Blend)-ĐK & TĐH-K70C · Kíp 1 · giờ 
+ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/09/2026)
+ \, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại thông báo c
+ ủa trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-173539-20270109-420-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270109T000000Z
+DTEND:20270109T023000Z
+SUMMARY:Thi: Xác suất thống kê (Nhóm 1)
+LOCATION:D9-303
+DESCRIPTION:Mã lớp 173539 · (Blend)-ĐK & TĐH-K70C · Kíp 1 · giờ 
+ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/09/2026)
+ \, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại thông báo c
+ ủa trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-175013-20270109-750-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270109T053000Z
+DTEND:20270109T080000Z
+SUMMARY:Thi: Văn hóa kinh doanh và tinh thần khởi nghiệp (Nhóm 1\
+ , Nhóm 2)
+LOCATION:D3-101
+DESCRIPTION:Mã lớp 175013 · (Blend)-Bổ trợ-K69S · Kíp 3 · giờ 
+ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/09/2026)
+ \, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại thông báo c
+ ủa trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-175013-20270109-750-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270109T053000Z
+DTEND:20270109T080000Z
+SUMMARY:Thi: Văn hóa kinh doanh và tinh thần khởi nghiệp (Nhóm 3)
+LOCATION:D3-201
+DESCRIPTION:Mã lớp 175013 · (Blend)-Bổ trợ-K69S · Kíp 3 · giờ 
+ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/09/2026)
+ \, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại thông báo c
+ ủa trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172861-20270111-570-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270111T023000Z
+DTEND:20270111T050000Z
+SUMMARY:Thi: Kiến trúc máy tính
+LOCATION:Phòng máy_TTMT
+DESCRIPTION:Mã lớp 172861 · KH máy tính - KT máy tính-K70C · Kíp 
+ 2 · giờ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 
+ 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại th
+ ông báo của trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172890-20270112-750-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270112T053000Z
+DTEND:20270112T080000Z
+SUMMARY:Thi: Cơ sở dữ liệu
+LOCATION:Phòng máy_TTMT
+DESCRIPTION:Mã lớp 172890 · KT máy tính-K69C · Kíp 3 · giờ kết
+  thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/09/2026)\, Tr
+ ạm Bách Khoa. Có thể đã thay đổi\, xem lại thông báo của 
+ trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172854-20270115-570-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270115T023000Z
+DTEND:20270115T050000Z
+SUMMARY:Thi: Nhập môn các phương pháp tối ưu
+LOCATION:D9-105
+DESCRIPTION:Mã lớp 172854 · KH máy tính -K70C · Kíp 2 · giờ kế
+ t thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/09/2026)\, T
+ rạm Bách Khoa. Có thể đã thay đổi\, xem lại thông báo của
+  trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-175325-20270117-900-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270117T080000Z
+DTEND:20270117T103000Z
+SUMMARY:Thi: Kinh tế chính trị Mác - Lênin
+LOCATION:D3-101
+DESCRIPTION:Mã lớp 175325 · Toàn trường-K69S · Kíp 4 · giờ k
+ ết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 11/09/2026)\
+ , Trạm Bách Khoa. Có thể đã thay đổi\, xem lại thông báo c
+ ủa trường.
+END:VEVENT
+BEGIN:VEVENT
+UID:tbk-20261-172897-20270118-750-thi@tradabachkhoa.net
+DTSTAMP:20261216T134800Z
+DTSTART:20270118T053000Z
+DTEND:20270118T080000Z
+SUMMARY:Thi: Technical Writing and Presentation
+LOCATION:D5-301
+DESCRIPTION:Mã lớp 172897 · KH máy tính - KT máy tính-K69S · Kíp 
+ 3 · giờ kết thúc là ước tính\nTheo TKB học kỳ 20261 (bản 
+ 11/09/2026)\, Trạm Bách Khoa. Có thể đã thay đổi\, xem lại th
+ ông báo của trường.
+END:VEVENT
+END:VCALENDAR
