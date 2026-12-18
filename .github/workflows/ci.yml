@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Check JavaScript syntax
+        run: |
+          git ls-files -z '*.js' | xargs -0 -n1 node --check
+      - name: Validate extension entry points
+        run: |
+          node <<'JS'
+          const m = require('./manifest.json');
+          const files = [m.background.service_worker, m.action.default_popup, ...Object.values(m.icons),
+            ...m.content_scripts.flatMap(s => [...s.js, ...(s.css || [])])];
+          for (const file of files) require('fs').accessSync(file);
+          JS
